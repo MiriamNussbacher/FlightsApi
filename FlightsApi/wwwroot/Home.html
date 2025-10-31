@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <script src="home.js"></script>
+    <title></title>
+</head>
+<body>
+    <div>
+        <label for="txtFlightNumber">מספר טיסה</label>
+        <input type="text" id="txtFlightNumber" /> <br />
+        <label for="txtSource">מקור</label>
+        <input type="text" id="txtSource" /> <br />
+        <label for="txtDest">יעד</label>
+        <input type="text" id="txtDest" /> <br />
+        <label for="txtAirplainId">מזהה מטוס</label>
+        <input type="text" id="txtAirplainId" /> <br />
+    </div>
+    <h1>Welcome to my flights site!!!</h1>
+    <button onclick="getFlightsFromServer()">Get All Available Flights</button>
+    <button onclick="addFlightsToServer()">Add Flight</button>
+    <button onclick="updateFlight()">Update Flight</button>
+</body>
+</html>
